@@ -4,7 +4,7 @@ A collection of my practical pneumatic control circuits and PLC ladder logic sim
 
 ## Tools Used
 - Festo FluidSIM (Pneumatics)
-- Selec SELPRO (PLC Ladder Logic)
+
 
 ---
 
