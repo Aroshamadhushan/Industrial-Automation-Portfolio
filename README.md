@@ -20,5 +20,5 @@ To ensure operator safety by requiring both push buttons to be pressed simultane
 - AND (Twin-pressure) logic valve
 
 **Simulation:**  
-![Two-Hand Safety Press Circuit](Two-Hand Safety Press Circuit.png)
+![Two-Hand Safety Press Circuit](TwoHandSafetyPressCircuit.png)
 
