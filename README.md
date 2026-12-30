@@ -51,9 +51,5 @@ An electro-pneumatic control circuit designed and simulated in **Festo FluidSIM*
 - Confirm `T1` is set to `5.0 s` and `A1` stroke-range linkage is verified before capturing final assets.
 - Export clean screenshots without popups, tooltips, or superimposed-line markers.
 
-## Repository Contents
-- `circuit/timed_clamping_5s.ct` — FluidSIM circuit file
-- `assets/initial_state.png` — Clean schematic before simulation
-- `assets/active_extend.png` — Latched `K1` and energized `Y1` state
-- `assets/timer_hold.png` — `A1` triggered and `T1` timing state
+
 
