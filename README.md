@@ -47,9 +47,6 @@ An electro-pneumatic control circuit designed and simulated in **Festo FluidSIM*
 ### Timer Hold (`A1` Reached, `T1` Counting)
 ![Timer Hold](time.png)
 
-## Verification Notes
-- Confirm `T1` is set to `5.0 s` and `A1` stroke-range linkage is verified before capturing final assets.
-- Export clean screenshots without popups, tooltips, or superimposed-line markers.
 
 
 
